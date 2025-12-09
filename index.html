@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBite - Micro-Courses Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors">
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-800 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">EduBite</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#why" class="hover:text-blue-600">Why EduBite</a>
+                <a href="#courses" class="hover:text-blue-600">Courses</a>
+                <a href="#testimonials" class="hover:text-blue-600">Testimonials</a>
+                <a href="#pricing" class="hover:text-blue-600">Pricing</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button id="darkModeToggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                    </svg>
+                </button>
+                <button id="signupBtn" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Bite-Sized Learning for Busy Professionals</h2>
+            <p class="text-xl mb-8">Master new skills in minutes with our micro-courses designed for modern learners.</p>
+            <div class="space-x-4">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100">Start Now</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600">Try Free Lesson</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why EduBite Section -->
+    <section id="why" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12">Why Choose EduBite?</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Quick Learning</h4>
+                    <p>Complete courses in 15-30 minutes, perfect for busy schedules.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Expert Instructors</h4>
+                    <p>Learn from industry professionals with real-world experience.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-100 dark:bg-purple-900 p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Flexible Access</h4>
+                    <p>Access courses anytime, anywhere on any device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Courses Grid -->
+    <section id="courses" class="py-16">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12">Popular Courses</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/400x200?text=Python+Basics" alt="Python Basics" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2">Python Basics</h4>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Learn the fundamentals of Python programming in just 20 minutes.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$9.99</span>
+                            <a href="course-detail.html?id=1" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/400x200?text=React+Essentials" alt="React Essentials" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2">React Essentials</h4>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Master React components and state management quickly.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$14.99</span>
+                            <a href="course-detail.html?id=2" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">View Course</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/400x200?text=Data+Science+Intro" alt="Data Science Intro" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold mb-2">Data Science Intro</h4>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Get started with data analysis and visualization techniques.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$19.99</span>
+                            <a href="course-detail.html?id=3" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">View Course</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Backend: Fetch courses from API and populate grid dynamically -->
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12">What Our Students Say</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md">
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">"EduBite helped me learn Python in my lunch break. The bite-sized lessons are perfect!"</p>
+                    <div class="flex items-center">
+                        <img src="https://via.placeholder.com/50x50?text=JS" alt="John Smith" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h5 class="font-semibold">John Smith</h5>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md">
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">"The React course was exactly what I needed to upskill quickly. Highly recommend!"</p>
+                    <div class="flex items-center">
+                        <img src="https://via.placeholder.com/50x50?text=JD" alt="Jane Doe" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h5 class="font-semibold">Jane Doe</h5>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Frontend Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Backend: Fetch testimonials from API -->
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" class="py-16">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12">Choose Your Plan</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 text-center">
+                    <h4 class="text-2xl font-semibold mb-4">Basic</h4>
+                    <p class="text-4xl font-bold text-blue-600 mb-4">$9.99<span class="text-lg">/month</span></p>
+                    <ul class="text-left mb-6">
+                        <li>Access to 5 courses</li>
+                        <li>Certificate of completion</li>
+                        <li>Email support</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700 w-full">Get Started</button>
+                </div>
+                <div class="bg-blue-600 text-white rounded-lg shadow-md p-6 text-center relative">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">Popular</div>
+                    <h4 class="text-2xl font-semibold mb-4">Pro</h4>
+                    <p class="text-4xl font-bold mb-4">$19.99<span class="text-lg">/month</span></p>
+                    <ul class="text-left mb-6">
+                        <li>Unlimited courses</li>
+                        <li>Priority support</li>
+                        <li>Downloadable resources</li>
+                        <li>Progress tracking</li>
+                    </ul>
+                    <button class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 w-full">Get Started</button>
+                </div>
+                <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 text-center">
+                    <h4 class="text-2xl font-semibold mb-4">Enterprise</h4>
+                    <p class="text-4xl font-bold text-blue-600 mb-4">$49.99<span class="text-lg">/month</span></p>
+                    <ul class="text-left mb-6">
+                        <li>All Pro features</li>
+                        <li>Team management</li>
+                        <li>Custom integrations</li>
+                        <li>Dedicated account manager</li>
+                    </ul>
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700 w-full">Contact Sales</button>
+                </div>
+            </div>
+            <!-- Backend: Handle subscription logic and payment processing -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">EduBite</h5>
+                    <p>Empowering learners with bite-sized education.</p>
+                </div>
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Courses</h5>
+                    <ul>
+                        <li><a href="#" class="hover:text-blue-400">Programming</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Data Science</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Design</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Support</h5>
+                    <ul>
+                        <li><a href="#" class="hover:text-blue-400">Help Center</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Follow Us</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-blue-400">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="hover:text-blue-400">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 EduBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Signup/Login Modal -->
+    <div id="authModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50">
+        <div class="bg-white dark:bg-gray-800 rounded-lg p-8 w-full max-w-md mx-4">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold">Sign Up / Login</h3>
+                <button id="closeModal" class="text-gray-500 hover:text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="signupForm">
+                <form>
+                    <div class="mb-4">
+                        <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                        <input type="email" id="email" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-700">
+                    </div>
+                    <div class="mb-4">
+                        <label for="password" class="block text-sm font-medium mb-2">Password</label>
+                        <input type="password" id="password" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-700">
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Sign Up</button>
+                </form>
+                <p class="mt-4 text-center">Already have an account? <a href="#" id="switchToLogin" class="text-blue-600 hover:underline">Login</a></p>
+            </div>
+            <div id="loginForm" class="hidden">
+                <form>
+                    <div class="mb-4">
+                        <label for="loginEmail" class="block text-sm font-medium mb-2">Email</label>
+                        <input type="email" id="loginEmail" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-700">
+                    </div>
+                    <div class="mb-4">
+                        <label for="loginPassword" class="block text-sm font-medium mb-2">Password</label>
+                        <input type="password" id="loginPassword" class="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-700">
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Login</button>
+                </form>
+                <p class="mt-4 text-center">Don't have an account? <a href="#" id="switchToSignup" class="text-blue-600 hover:underline">Sign Up</a></p>
+            </div>
+            <!-- Backend: Handle authentication logic here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
